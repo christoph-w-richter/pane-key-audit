@@ -1,0 +1,1 @@
+Reads locale keys from a YAML file for tmux pane status bars, deduplicates adjacent missing keys, and writes TSV lines to stdout.
