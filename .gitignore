@@ -1,0 +1,5 @@
+# christoph-w-richter/pane-key-audit
+.env.local
+Thumbs.db
+node_modules/
+dist/
